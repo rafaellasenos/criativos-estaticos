@@ -1,0 +1,23 @@
+# Variáveis de ambiente (chaves de API)
+.env
+
+# Assets do cliente — coloque seus arquivos em _assets/ localmente
+_assets/*.jpg
+_assets/*.jpeg
+_assets/*.png
+_assets/*.webp
+_assets/*.svg
+_assets/*.gif
+_assets/produto/
+_assets/pessoas/
+_assets/site-*/
+
+# Artes geradas — criadas localmente a cada run
+outputs/
+
+# Estado de execução
+state.json
+
+# Dependências e temporários
+_temp/
+node_modules/
